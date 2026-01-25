@@ -1,9 +1,3 @@
-## Hi there 👋
-
-<!--
-**Siddharth8988/siddharth8988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 # 💫 About Me:
 I m currently pursuing Btech in CS specialization in Artificial Intelligence and Machine Learning <br>Versed in Programming languages C, Java ,Python.<br>Currently working projects are RAG Models.<br>General knowledge on Network Security and Cybersecurity tools.<br>Have a blog site on both the above mentioned domains.<br>Certified in Ethical Hacking Workshop conducted by Datapro Computers Organisation 
 
@@ -26,5 +20,5 @@ I m currently pursuing Btech in CS specialization in Artificial Intelligence and
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Siddharth8988&icon=0&color=0)](https://visitcount.itsvg.in)
-- ⚡ Fun fact: ...
--->
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
