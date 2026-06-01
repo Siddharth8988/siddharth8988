@@ -1,6 +1,5 @@
 # 💫 About Me:
-I m currently pursuing Btech in CS specialization in Artificial Intelligence and Machine Learning <br>Versed in Programming languages C, Java ,Python.<br>Currently working projects are RAG Models.<br>General knowledge on Network Security and Cybersecurity tools.<br>Have a blog site on both the above mentioned domains.<br>Certified in Ethical Hacking Workshop conducted by Datapro Computers Organisation 
-
+I build things that retrieve, reason, and generate. B.Tech AI/ML | Currently deep in RAG architectures | Python · Java · C | Cybersecurity curious
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Siddharth_7267) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Siddharth Raju) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siddhartharaju7267@gmail.com) 
