@@ -1,5 +1,5 @@
 # 💫 About Me:
-I build things that retrieve, reason, and generate. B.Tech AI/ML | Currently deep in RAG architectures | Python · Java · C | Cybersecurity curious
+I build things that retrieve, reason, and generate. B.Tech AI/ML | Currently deep in RAG architectures and AI agents | Python · Java · C | Cybersecurity curious
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Siddharth_7267) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddhardha-raju-28ba75326/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siddhartharaju7267@gmail.com) 
